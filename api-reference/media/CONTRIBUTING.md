@@ -28,6 +28,7 @@ This is a rough outline of what a contributor's workflow looks like:
 - Make sure commit messages are in the proper format
 - Push changes in a topic branch to a personal fork of the repository
 - Submit a pull request to yorkie-team/yorkie-js-sdk
+- If it changes the devtools panel UI, add Before → After screenshots from `scripts/capture-before-after/` (see CLAUDE.md). From a fork the images go to your fork's `assets/pr-<n>` branch; maintainers can pass `--remote upstream`
 - The PR must receive a LGTM from maintainers
 
 Thanks for contributing!
@@ -36,10 +37,10 @@ Thanks for contributing!
 
 ### Building yorkie-js-sdk
 
-For building yorkie-js-sdk, You'll first need Node.js installed(Node.js version 18+ and pnpm version 9.6+ are required).
+For building yorkie-js-sdk, you'll first need Node.js and pnpm installed. CI tests on Node.js 22 and 24.
 
-- [Node.js](https://nodejs.org/en) (version 18+)
-- [pnpm](https://pnpm.io/) (version 9.6+)
+- [Node.js](https://nodejs.org/en) (version 22 or 24)
+- [pnpm](https://pnpm.io/) (version 12). The exact version is pinned by `packageManager` in `package.json`; any pnpm 12 switches to it on its own.
 
 ```bash
 # install packages
